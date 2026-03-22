@@ -1,0 +1,16 @@
+
+A charged particle passing through matter transfers energy to atomic electrons via its Coulomb field. 
+
+Ionization: If the energy transfer exceeds the binding energy, the electron is ejected 
+If it's less, the atom is excited to a higher state -> excitation.
+
+Note that this happens to ALL charged particles.... but it is more important in the case of heavy 
+
+## Connections
+- Quantified by: [[Bethe-Bloch Formula]]
+- Minimum energy loss defines: [[MIP]]
+- Fluctuations described by: [[Landau Distribution]]
+- Distinct from interaction with nuclei: [[Multiple Coulomb Scattering]]
+- At high energy, competes with: [[Bremsstrahlung]] (for electrons)
+- Exploited for particle ID via: [[dE-dx Particle Identification]]
+- Signal harvested by: [[Gas Ionization Detectors]], [[Semiconductor Detectors]]
