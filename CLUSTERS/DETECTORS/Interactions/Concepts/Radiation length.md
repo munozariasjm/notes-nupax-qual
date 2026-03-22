@@ -11,6 +11,18 @@ For instance:
 - [[EM showers]] length: ($\ln (E_0/E_c)$)
 - [[Moliere Radius]]: $21 MeV X_0/E_c$
 
+## Key Radiation Length Values ($X_0$)
+
+| Material | $X_0$ (cm) | Comments |
+|----------|--------|----------|
+| **Lead (Pb)** | **0.56 cm** | ATLAS LAr ECAL absorber |
+| **Iron (Fe)** | **1.76 cm** | HCAL absorbers |
+| Copper (Cu) | 1.43 cm | — |
+| **Silicon (Si)** | **9.4 cm** | Tracker material budget |
+| **Water (H₂O)**| **36.1 cm** | — |
+| Air (STP) | 304 m | — |
+| PbWO₄ crystal| 0.89 cm | CMS ECAL |
+
 # Numerical values
 ![[Pasted image 20260322151544.png|414]]
 Note for example that because of the low density, the radiation length of air is basically none, while for lead it's less than a centimeter.
