@@ -4,53 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "191f67e440ef794f",
+        "id": "3ed7b714a8c15a38",
         "type": "tabs",
         "children": [
           {
-            "id": "d4193119f59970df",
+            "id": "272f60cd3de54c80",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DETECTORS/Interactions/Concepts/Ionization and Excitation.md",
+                "file": "DETECTORS/Interactions/Particle Type/Gamma.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ionization and Excitation"
+              "title": "Gamma"
             }
           },
           {
-            "id": "18db56f346318133",
+            "id": "33458cd93fcc2c89",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DETECTORS/Interactions/Particle Type/Electrons.md",
+                "file": "DETECTORS/Interactions/Concepts/Pair production.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Electrons"
-            }
-          },
-          {
-            "id": "283a84a6c3ef354e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "DETECTORS/Interactions/Concepts/Bethe-Bloch Formula.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Bethe-Bloch Formula"
+              "title": "Pair production"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -215,6 +201,8 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "markdown-importer:Open format converter": false,
+      "publish:Publish changes...": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -225,24 +213,51 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "283a84a6c3ef354e",
+  "active": "33458cd93fcc2c89",
   "lastOpenFiles": [
-    "DETECTORS/Interactions/Concepts/MIP.md",
-    "DETECTORS/Interactions/Concepts/Bethe-Bloch Formula.md",
-    "assets",
-    "assets/Pasted image 20260321212419.png",
+    "DETECTORS/Interactions/Particle Type/Gamma.md",
+    "DETECTORS/Interactions/Concepts/Compton scattering.md",
+    "Pasted image 20260322160457.png",
+    "DETECTORS/Interactions/Concepts/Photoelectric effect.md",
+    "DETECTORS/Interactions/Particle Type/Light charged.md",
+    "assets/Pasted image 20260322160302.png",
+    "assets/Pasted image 20260322155443.png",
     "DETECTORS/Interactions/Particle Type/Heavy Charged Particle.md",
-    "DETECTORS/Interactions/Particle Type/Electrons.md",
+    "DETECTORS/Interactions/Concepts/Cherenkov radiation.md",
+    "DETECTORS/Interactions/Concepts/Bremsstrahlung.md",
+    "assets/Pasted image 20260322153815.png",
+    "DETECTORS/Interactions/Concepts/Larmor's formula.md",
+    "DETECTORS/Interactions/Concepts/Critical energy.md",
+    "DETECTORS/Interactions/Concepts/Radiation length.md",
+    "DETECTORS/Interactions/Concepts/Synchotron.md",
+    "DETECTORS/Interactions/Concepts/Multiple Coulomb Scattering.md",
+    "DETECTORS/SignalCollection/Scintillators.md",
+    "assets/Pasted image 20260322151544.png",
+    "assets/Pasted image 20260322151536.png",
+    "assets/Pasted image 20260322151515.png",
+    "assets/Pasted image 20260322151338.png",
+    "DETECTORS/Interactions/Concepts/MIP.md",
     "DETECTORS/Interactions/Concepts/Ionization and Excitation.md",
+    "SM/Particles/Leptons/Electrons.md",
+    "DETECTORS/Interactions/Concepts/Pair production.md",
+    "DETECTORS/Interactions/Concepts/Bethe-Bloch Formula.md",
+    "assets/Pasted image 20260322143949.png",
+    "SM/Bound systems",
+    "SM/Particles/Leptons",
+    "SM/Particles",
+    "SM",
+    "DETECTORS/Interactions/Concepts/Bragg curve.md",
+    "assets/Pasted image 20260322132134.png",
+    "dE-dx Particle Identification.md",
+    "DETECTORS/Interactions/Concepts/Channelling.md",
+    "Untitled.base",
+    "2026-03-22.md",
+    "assets",
     "DETECTORS/Interactions/Concepts",
     "DETECTORS/Interactions/Particle Type",
     "Welcome.md",
     "Untitled 2",
     "DETECTORS/Interactions/charged_particles",
-    "DETECTORS/Untitled.md",
-    "DETECTORS/SignalCollection",
-    "Untitled 1",
-    "DETECTORS/Interactions",
-    "DETECTORS"
+    "DETECTORS/Untitled.md"
   ]
 }

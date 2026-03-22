@@ -1,5 +1,7 @@
 A minimum ionizing particle is basically a particle that has the minimum energy corresponding to the [[Bethe-Bloch Formula]].
+This minimum is almost material independent... and it happens around 
 
-Since the only dependence on the particles we see functionally has to do with the equation of state
+$$\beta \gamma \approx 3-4 \Rightarrow \beta\approx 0.996$$
 
-This minimum is achieved in such a way that 
+For heavy materials (i.e. $A\sim 2Z$, this minimum occurs around $2$).
+
