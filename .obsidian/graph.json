@@ -6,7 +6,22 @@
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": false,
-  "colorGroups": [],
+  "colorGroups": [
+    {
+      "query": "path:DETECTORS/Interactions",
+      "color": {
+        "a": 1,
+        "rgb": 15874618
+      }
+    },
+    {
+      "query": "path:DETECTORS/SignalCollection  ",
+      "color": {
+        "a": 1,
+        "rgb": 14069084
+      }
+    }
+  ],
   "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": 0,
@@ -17,6 +32,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 1.1313448300094069,
+  "scale": 1.178159589442335,
   "close": true
 }

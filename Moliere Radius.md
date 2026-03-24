@@ -1,1 +1,0 @@
-The Moliere radius is an estimator of 

@@ -1,0 +1,1 @@
+This is the region of the proportionality in where the avalanche starts saturating and no longer the amplification is doable.
