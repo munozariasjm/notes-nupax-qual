@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "b51798df4e0dac95",
+        "id": "d70a8562eb5288ca",
         "type": "tabs",
         "children": [
           {
-            "id": "91c3f5e46ef05803",
+            "id": "34f705b278c5146e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "DETECTORS/MeasurementType/Tracking.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Tracking"
             }
           }
         ]
@@ -194,11 +198,24 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "91c3f5e46ef05803",
+  "active": "34f705b278c5146e",
   "lastOpenFiles": [
+    "assets/Pasted image 20260325093419.png",
+    "DETECTORS/SignalCollection/Mechanism/Scintillators.md",
+    "DETECTORS/SignalCollection/DetectorType/LarTCPs.md",
+    "DETECTORS/MeasurementType/Tracking.md",
+    "DETECTORS/SignalCollection/Mechanism/Liquid detectors.md",
+    "DETECTORS/SignalCollection/DetectorType/MPGDs.md",
+    "DETECTORS/Problems/Askaryan Effect.md",
+    "assets/Pasted image 20260325090107.png",
+    "assets/Pasted image 20260325085909.png",
+    "DETECTORS/SignalCollection/DetectorType/Organic scintillators.md",
+    "DETECTORS/SignalCollection/DetectorType/Liquid Scintillators.md",
+    "DETECTORS/SignalCollection/Mechanism/Semiconductor detectors.md",
+    "DETECTORS/SignalCollection/Mechanism/Gaseous detectors.md",
+    "DETECTORS/SignalCollection/Concepts/Quenching gases.md",
     "DETECTORS/SignalCollection/DetectorType/PMTs.md",
     "assets/Pasted image 20260324230719.png",
-    "DETECTORS/SignalCollection/Mechanism/Gaseous detectors.md",
     "DETECTORS/SignalCollection/Signal Collection.md",
     "DETECTORS/Interactions/Concepts/Cherenkov radiation.md",
     "DETECTORS/SignalCollection/Concepts/Geiger mode.md",
@@ -207,34 +224,22 @@
     "assets/Recording 20260322164249.m4a",
     "DETECTORS/SignalCollection/Mechanism/Cherenkov detectors.md",
     "DETECTORS/SignalCollection/DetectorType/PMT.md",
-    "DETECTORS/SignalCollection/Mechanism/Scintillators.md",
-    "DETECTORS/SignalCollection/Mechanism/Semiconductor detectors.md",
     "DETECTORS/SignalCollection/DetectorType/Silicon strip detector.md",
     "DETECTORS/SignalCollection/DetectorType/Silicon pixel detector.md",
     "DETECTORS/SignalCollection/DetectorType/RPCs.md",
     "DETECTORS/SignalCollection/DetectorType/PIN photodiode.md",
-    "DETECTORS/SignalCollection/DetectorType/Organic scintillators.md",
     "assets/Pasted image 20260324222205.png",
     "DETECTORS/Interactions/Particle Type/Gamma.md",
     "DETECTORS/SignalCollection/Liquid ionization Charge.md",
     "DETECTORS/MeasurementType",
-    "LarTCP.md",
     "DETECTORS/Problems/Hall effect.md",
-    "Inorganic scintillators.md",
-    "DETECTORS/SignalCollection/DetectorType/Scintillation.md",
-    "DETECTORS/SignalCollection/Mechanism/Calometers.md",
-    "DETECTORS/SignalCollection/Mechanism/Liquid detectors.md",
-    "DETECTORS/Interactions/Particle Type/Light charged.md",
     "assets/Pasted image 20260324181954.png",
     "assets/Pasted image 20260324181947.png",
-    "DETECTORS/SignalCollection/DetectorType/Avalanche Photodiode.md",
     "assets/Pasted image 20260324181611.png",
     "assets/Pasted image 20260324180523.png",
     "DETECTORS/OtherApplications",
     "assets/Pasted image 20260324175145.png",
     "DETECTORS/Problems",
-    "assets/Pasted image 20260324174422.png",
-    "assets/Pasted image 20260324172829.png",
     "DETECTORS/SignalCollection/DetectorType",
     "DETECTORS/SignalCollection/Concepts",
     "DETECTORS/SignalCollection/Mechanism",

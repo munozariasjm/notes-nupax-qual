@@ -24,6 +24,6 @@ The reason why the others didn't work very well is because they don't have many 
 
 # Gotchas
 
-- There are a couple differences between these TCPs and things like [[LarTCP]] (in general Liquid TCPs):
+- There are a couple differences between these TCPs and things like [[LarTCPs]] (in general Liquid TCPs):
 	-  The main thing being that this is low material budget, which makes the application very different, in gasTPCs we don't want to disturb the particles too much.
 	- Because we are working with noble gases, UV gamma rays might become a problem (because the work function of these materials is smaller than for liquids), we might have photoelectric effect generating noise for example. On the other hand, for liquids they wouldn't care of this UV (non-ionizing for them), and actually they use photomultipliers to use that for signal collection.

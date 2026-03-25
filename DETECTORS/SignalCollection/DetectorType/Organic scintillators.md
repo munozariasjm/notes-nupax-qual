@@ -1,4 +1,4 @@
-Mostly plastic are used.
+Mostly plastic are used via [[Scintillators]], but having [[Liquid detectors]] is another option for the phase of the molecules.
 The response to ionization is not linear at all.
 
 - **Mechanism**: Light is produced through transitions in the **free molecular orbitals** (the $\pi$-electron structure) of the molecules. Because this is a molecular process, organic scintillators can work in solid, liquid, or gas phases.

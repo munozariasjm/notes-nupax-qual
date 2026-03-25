@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "cherenkov",
+  "search": "",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -32,6 +32,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 1.8095365999593689,
-  "close": false
+  "scale": 0.8664766853175734,
+  "close": true
 }
