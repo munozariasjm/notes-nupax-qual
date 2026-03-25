@@ -12,4 +12,4 @@ Note that this happens to ALL charged particles.... but it is more important in 
 - Distinct from interaction with nuclei: [[Multiple Coulomb Scattering]]
 - At high energy, competes with: [[Bremsstrahlung]] (for electrons)
 - Exploited for particle ID via: [[dE-dx Particle Identification]]
-- Signal used by: [[Gas Ionization Detectors]], [[Semiconductor detectors]]
+- Signal used by: [[Gaseous detectors]] and [[Semiconductor detectors]].

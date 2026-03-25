@@ -1,0 +1,1 @@
+This method requires know (with several sampling points) the number of ionized events.

@@ -16,6 +16,7 @@ For visible light (400–700 nm):
 $$\frac{dN}{dx}\bigg|_{visible} \approx 490 \sin^2\theta_c \text{ photons/cm}$$
 
 ### Application in Detectors
+Tool used by [[Cherenkov detectors]]
 - **Threshold Cherenkov counter**: Binary yes/no based on $\beta_{thr}$.
 - **RICH (Ring Imaging Cherenkov)**: Measures ring radius to find $\beta$, allowing for particle identification (PID) when combined with momentum $p$.
 - **Water Cherenkov**: Large volumes (Super-K, IceCube) use ring sharpness to distinguish [[Light charged|electrons]] (fuzzy) from [[Heavy Charged Particle|muons]] (sharp).

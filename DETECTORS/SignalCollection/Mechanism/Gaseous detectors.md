@@ -26,13 +26,18 @@ The reason why the X-Axis is limited to only 1KV is because for higher voltages 
 After the electronic detection revolution we started seeing nice applications.
 Modern detectors work in the proportional region mainly. And some good examples are:
 
-[[Drift chamber]]
-[[MPGDs]]
-[[TPCs]]
+
+For tracking:
+	[[Drift chamber]] 
+	[[MPGDs]]
+For actual PID:
+	[[Gas TPCs]]
+	[[RPCs]]
 ### Historical
 
 These detector's revolution happened with 'image' based detectors like bubble and spark chambers.
 The main problem is that they aren't digital so they cant be triggered and the spatial resolution is kinda low. 
+One example of a classical detector is a [[Geiger-Muller counter]].
 
 # Gotchas
 

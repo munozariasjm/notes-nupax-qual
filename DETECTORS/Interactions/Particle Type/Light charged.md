@@ -1,4 +1,4 @@
-Light charged particles (electrons and positrons) differ from heavy particles because their low mass leads to significant radiation losses at relatively low energies.
+0Light charged particles (electrons and positrons) differ from heavy particles because their low mass leads to significant radiation losses at relatively low energies.
 
 ### Main Mechanisms
 - **Ionization**: Dominates below the **[[Critical energy]]** ($E_c$).
