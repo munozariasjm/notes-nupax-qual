@@ -1,4 +1,4 @@
-For [[Photons]] the story is a bit different because they dont have mass nor charge.
+For $\gamma$ the story is a bit different because they dont have mass nor charge.
 In order, their main energy deposition mechanisms are:
 
 

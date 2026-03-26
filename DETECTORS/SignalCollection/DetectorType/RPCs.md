@@ -9,7 +9,7 @@ The goal is to have small thin tubes filled with gas:
 
 
 
-A good application of this are [[Muon]] triggers at [[CMS]].
+A good application of this are muons at CMS.
 
 When a muon passes through the chamber, electrons are knocked out of the atoms of the gas. These electrons in turn hit other atoms causing an avalanche of electrons. The electrodes are transparent to the signal (the electrons), which are instead picked up by external metallic strips after a small but precise time delay. The pattern of hit strips gives a quick measure of the muon's momentum, which is then used by the trigger to make immediate decisions about whether the data are worth keeping. RPCs combine a good spatial resolution with a time resolution of just one nanosecond (one billionth of a second).
 

@@ -18,7 +18,21 @@
       "query": "path:DETECTORS/SignalCollection  ",
       "color": {
         "a": 1,
-        "rgb": 14069084
+        "rgb": 16609614
+      }
+    },
+    {
+      "query": "path:THEORYSM/ ",
+      "color": {
+        "a": 1,
+        "rgb": 5743594
+      }
+    },
+    {
+      "query": "path:DETECTORS  ",
+      "color": {
+        "a": 1,
+        "rgb": 10814228
       }
     }
   ],
@@ -28,10 +42,10 @@
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": false,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
-  "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.8664766853175734,
+  "centerStrength": 0.440987888862503,
+  "repelStrength": 7.63159977835827,
+  "linkStrength": 0.601559407899945,
+  "linkDistance": 66,
+  "scale": 1.1661226213411058,
   "close": true
 }

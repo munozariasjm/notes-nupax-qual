@@ -1,0 +1,1 @@
+Because of the [[Color confinement]], there cannot be any colorless particle 

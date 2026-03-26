@@ -5,7 +5,7 @@
 
 ![[Pasted image 20260324175145.png]]
 
-The vertex detector is very important for short lived particles like [[Higgs]], [[B-meson]], etc.
+The vertex detector is very important for short lived particles like the Higgs, etc.
 
 
 ### Advantages

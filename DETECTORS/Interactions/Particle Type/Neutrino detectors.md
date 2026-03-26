@@ -7,7 +7,7 @@ Neutrinos interact only via the weak force, with extremely small cross sections 
 
 ### Detector signatures
 - **IBD**: Prompt signal (positron) and delayed signal (neutron capture).
-- **Water Cherenkov**: $\nu_\mu$ produces sharprings (muon); $\nu_e$ produces fuzzy rings (electron).
+- **Water [[Cherenkov detectors]]**: $\nu_\mu$ produces sharprings (muon); $\nu_e$ produces fuzzy rings (electron).
 
 ### The Neutrino Floor
 Irreducible background for Dark Matter (WIMP) searches.

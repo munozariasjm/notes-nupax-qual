@@ -1,0 +1,1 @@
+Groups of [[Quarks]] with very weird combination of colors but still colorless.

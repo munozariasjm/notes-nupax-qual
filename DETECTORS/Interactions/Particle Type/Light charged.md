@@ -1,4 +1,4 @@
-0Light charged particles (electrons and positrons) differ from heavy particles because their low mass leads to significant radiation losses at relatively low energies.
+0Light charged particles (electrons and positrons) differ from heavy particles because their low mass leads to significant radiation losses at relatively low energies. 
 
 ### Main Mechanisms
 - **Ionization**: Dominates below the **[[Critical energy]]** ($E_c$).
@@ -12,7 +12,7 @@ $$\bigg(\frac{dE}{dx}\bigg)_{ion} = \bigg(\frac{dE}{dx}\bigg)_{brem}$$
 - **Water**: $E_c \approx 78$ MeV.
 
 ### Other Radiation
-- **[[Synchrotron radiation]]**: Power scales as $E^4/m^4$. Major factor for circular accelerators.
+- [[Synchotron radiation]]: Power scales as $E^4/m^4$. Major factor for circular accelerators.
 - **[[Cherenkov radiation]]**: Threshold for electrons in water is $T_{thr} \approx 0.26$ MeV.
 - **[[Transition Radiation]]**: Used for $e/\pi$ separation via X-ray emission.
 
