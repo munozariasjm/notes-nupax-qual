@@ -4,24 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "a9821d85fe5db6c6",
+        "id": "09cac216c4b912e9",
         "type": "tabs",
         "children": [
           {
-            "id": "87e8764e41899f01",
+            "id": "eb21d71a266a6cee",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TODO/Topics to study better.md",
+                "file": "THEORYSM/Concepts/Hadronization.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Topics to study better"
+              "title": "Hadronization"
+            }
+          },
+          {
+            "id": "0397da2dd7251f9f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "THEORYSM/Particles/Hadrons/Quarks.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Quarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -94,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "DETECTORS/Interactions/1.1 Ionization and Excitation.md",
+                "file": "THEORYSM/Particles/Hadrons/Quarks.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +119,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 1.1 Ionization and Excitation"
+              "title": "Backlinks for Quarks"
             }
           },
           {
@@ -198,54 +213,53 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "87e8764e41899f01",
+  "active": "0397da2dd7251f9f",
   "lastOpenFiles": [
-    "THEORYSM/Particles/Neutrinos.md",
-    "THEORYSM/Particles/Leptons/Electron Neutrinos.md",
-    "NEWPHYSICS/Strong CP problem.md",
+    "THEORYSM/Concepts/Jets.md",
+    "assets/Pasted image 20260402094240.png",
+    "THEORYSM/Concepts/Hadronization.md",
     "TODO/Topics to study better.md",
-    "THEORYSM/The Standard Model.md",
-    "THEORYSM/Particles/Hadrons/Exotic bound states.md",
-    "THEORYSM/Particles.md",
-    "THEORYSM/Particles/Hadrons/Baryons.md",
-    "THEORYSM/Particles/Hadrons/Mesons.md",
-    "THEORYSM/Particles/Leptons.md",
-    "DETECTORS/Interactions/Concepts/Ionization and Excitation.md",
-    "NEWPHYSICS/Open Problems.md",
+    "DETECTORS/Detectors.md",
+    "DETECTORS/Experiments/Colliders.md",
+    "DETECTORS/Experiments",
+    "THEORYSM/Concepts/Strong running coupling.md",
+    "THEORYSM/Forces/Strong force.md",
+    "THEORYSM/Concepts/Scaling violations.md",
+    "THEORYSM/Concepts/Bjorken scaling.md",
+    "THEORYSM/Concepts/PDFs.md",
+    "assets/Pasted image 20260402091924.png",
     "NEWPHYSICS/Precision physics.md",
-    "NEWPHYSICS/Precision Measurements.md",
-    "Untitled.canvas",
-    "NEWPHYSICS/Fundamentally unexplained.md",
-    "DETECTORS/SignalCollection/DetectorType/RPCs.md",
-    "DETECTORS/Interactions/Particle Type/Gamma.md",
-    "DETECTORS/SignalCollection/DetectorType/Silicon pixel detector.md",
-    "THEORYSM/Particles/Bosons/Higgs.md",
-    "DETECTORS/Interactions/Particle Type/Heavy charged particles.md",
-    "DETECTORS/Interactions/Concepts/Electromagnetic Shower.md",
-    "DETECTORS/Interactions/Particle Type/Light charged.md",
-    "THEORYSM/Particles/Bosons/Photons.md",
-    "DETECTORS/Interactions/Concepts/Synchotron radiation.md",
+    "THEORYSM/Concepts/EMC effect.md",
+    "assets/Pasted image 20260402091658.png",
+    "THEORYSM/Concepts/Quark-parton model.md",
+    "THEORYSM/Concepts/Deep inelastic scattering.md",
+    "THEORYSM/Concepts/DGLAP.md",
+    "assets/Pasted image 20260402084417.png",
+    "THEORYSM/Concepts/Callan-Gross relation.md",
+    "assets/Pasted image 20260402083933.png",
+    "assets/Pasted image 20260402083037.png",
+    "assets/Pasted image 20260402082850.png",
+    "THEORYSM/Concepts/Theta CP.md",
+    "assets/Pasted image 20260401100432.png",
+    "TODO/Gotchas in decays and rates.md",
+    "Gross-Llewellyn-Smith sum rule.md",
+    "Gottfried sum rule.md",
+    "THEORYSM/Collision/e+e- collisions.md",
+    "assets/Pasted image 20260401094742.png",
+    "THEORYSM/Collision",
+    "THEORYSM/Concepts/Color confinement.md",
+    "THEORYSM/Concepts/Fully inclusive ratio.md",
+    "assets/Pasted image 20260401091819.png",
+    "THEORYSM/Particles/Hadrons/Quarks.md",
     "THEORYSM/Concepts/Neutrino oscillation.md",
-    "THEORYSM/Particles/Leptons/Neutrino.md",
-    "Untitled 1",
-    "assets/Pasted image 20260325235754.png",
-    "assets/Pasted image 20260325231427.png",
+    "NUCLEAR/Moments",
+    "NUCLEAR/Nuclear Models",
+    "NUCLEAR/Concepts",
+    "Untitled.canvas",
     "THEORYSM/Problems",
     "Untitled",
     "THEORYSM/Particles/Hadrons",
     "THEORYSM/Particles/Bosons",
-    "assets/Pasted image 20260325212831.png",
-    "NUCLEAR",
-    "THEORYSM/Concepts",
-    "NEWPHYSICS",
-    "BSM",
-    "THEORYSM/Forces",
-    "assets/Pasted image 20260325124412.png",
-    "assets/Pasted image 20260325122128.png",
-    "assets/Pasted image 20260325121239.png",
-    "assets/Pasted image 20260325121152.png",
-    "assets/Pasted image 20260325120026.png",
-    "assets/Pasted image 20260325093419.png",
-    "assets/Pasted image 20260325090107.png"
+    "NUCLEAR"
   ]
 }

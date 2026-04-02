@@ -1,4 +1,4 @@
-The only non-electromagnetic process relevant to particle detection, driven by the [[Strong nuclear force]].
+The only non-electromagnetic process relevant to particle detection, driven by the [[Nuclear force]].
 
 ### Nuclear Interaction Length ($\lambda_{int}$)
 The mean free path for an inelastic nuclear interaction:

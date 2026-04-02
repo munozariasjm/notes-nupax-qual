@@ -1,7 +1,7 @@
 
 #tobecompleted
 [[Neutrinos]]
-Because of [[Neutrino matter oscillations]], we observe an effect of adiabatic transition in where at low energy, the oscillation probability is in essence the same as [[Neutrino oscillation]], but the number of neutrinos detected on Earth versus the number of neutrinos predicted are different by a factor of a 1/3, which is the [[Solar neutrino problem]]. 
+Because of [[Oscillations in Matter]], we observe an effect of adiabatic transition in where at low energy, the oscillation probability is in essence the same as [[Neutrino oscillation]], but the number of neutrinos detected on Earth versus the number of neutrinos predicted are different by a factor of a 1/3, which is the [[Solar neutrino problem]]. 
 
 We know the sun produces only [[Electron Neutrinos]]. This is because the probability of having a $\mu$ in there is basically zero.
 
