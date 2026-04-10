@@ -1,5 +1,5 @@
 
-A charged particle passing through matter transfers energy to atomic electrons via its Coulomb field ([[EM force]]).
+A charged particle passing through matter transfers energy to atomic electrons via its Coulomb field ([[QED]]).
 
 Ionization: If the energy transfer exceeds the binding energy, the electron is ejected 
 If it's less, the atom is excited to a higher state -> excitation.

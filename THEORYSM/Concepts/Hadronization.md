@@ -1,5 +1,5 @@
 
-Very related with [[Color confinement]], basically creates asymptotic freedom in quarks.
+Very related with [[Confinement]], basically creates asymptotic freedom in quarks.
 We don't observe free quarks... Quarks hadronize before we can see them as currents. 
 This happens for energies bellow the hadronization timescale:
 

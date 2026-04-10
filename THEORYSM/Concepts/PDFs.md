@@ -16,7 +16,7 @@ quark-antiquark pairs. Hence, we differentiate in between the sea ($q\bar q$) an
 ![[Pasted image 20260402091924.png]]
 ### **Interesting phenomena**
 
-**[[EMC effect]]**:
+**[[EMC]]**:
 For some reason, when one takes the quarks in deuterium, and compares them with Nuclear PDFs... the results are different. 
 
 **Shadowing**

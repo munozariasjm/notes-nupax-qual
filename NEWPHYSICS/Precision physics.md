@@ -4,4 +4,4 @@ Some disagreements Theory/Experiment
 
 [[0vbb]]
 
-[[EMC effect]]
+[[EMC]]

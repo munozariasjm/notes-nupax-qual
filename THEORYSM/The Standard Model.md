@@ -17,7 +17,7 @@ To describe the SM we need to account for the:
 Four fundamental forces: 
 - [[Strong force]]  - QCD
 - [[Weak force]]
-- [[EM force]] - QED
+- [[QED]] - QED
 
 Gravity... wtf is gravity. No body cares about gravity.
 

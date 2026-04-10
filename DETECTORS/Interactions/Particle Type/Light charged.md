@@ -5,6 +5,8 @@
 - **[[Bremsstrahlung]]**: Dominates above $E_c$. The fractional energy loss per unit length is $1/X_0$.
 - **LPM Effect**: Suppresses bremsstrahlung at ultra-high energies (>10 TeV).
 
+![[Pasted image 20260402203352.png|428]]
+
 ### Critical Energy ($E_c$)
 The energy where ionization loss equals radiation loss:
 $$\bigg(\frac{dE}{dx}\bigg)_{ion} = \bigg(\frac{dE}{dx}\bigg)_{brem}$$

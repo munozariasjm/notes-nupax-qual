@@ -11,26 +11,16 @@ SM
 - **QCD phase diagram**
 - EMC effect
 - See saw mechanism
-- What is indirect DM detection, is it the same as dissapearance?
+- What is indirect DM detection, is it the same as disappearance?
 - Are Higgs interactions suppressed at all?
+- Types of WIMP
+- Kaon decay / mixing.
+- Sakarov's conditions
+- LSND anomaly
 
 DETECTORS
 
-- How do we measure the current mass if all pdfs are inside a nucleon.
-- What are the 5 most important experiments?
-- 
+- What are the 10 most important experiments?
+- What are the neutrino detection mechanisms
+- Neutron detectors!
 
-
-# Question for Jordan
-
-1. Draw the QGP phase diagram
-2. The axis names
-3. RHIC vs LHC
-4. Where are neutron stars
-5. Neutrino mass vs oscillations
-6. PMNS four parameters
-7. How are the parameters from the PMNS measured.
-8. Draw the neutrino diagrams
-9. Types of neutrino scattering
-10. Higgs boson production (golden channel)
-11. 

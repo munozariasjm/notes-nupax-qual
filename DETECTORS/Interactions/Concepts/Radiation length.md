@@ -8,8 +8,14 @@ For instance:
 
 - [[Pair production]] (photons): $9X_0 / 7$
 - [[Multiple Coulomb Scattering]] (light particles): $\sqrt(x/X_0)$
-- [[EM showers]] length: ($\ln (E_0/E_c)$)
+- [[Electromagnetic Shower]]s length: ($\ln (E_0/E_c)$)
 - [[Moliere Radius]]: $21 MeV X_0/E_c$
+
+A good approximation:
+$$
+x_0 \approx \frac{180A}{Z^2}
+$$
+
 
 ## Key Radiation Length Values ($X_0$)
 
