@@ -4,63 +4,49 @@
     "type": "split",
     "children": [
       {
-        "id": "d809f19665b5fff2",
+        "id": "72ca0060d6bbcde9",
         "type": "tabs",
         "children": [
           {
-            "id": "03abe8860887e6bb",
+            "id": "519e7516106ffddc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "THEORYSM/Particles/Hadrons/Quarks.md",
+                "file": "THEORYSM/Particles/Hadrons/Mesons.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Quarks"
+              "title": "Mesons"
             }
           },
           {
-            "id": "53af9e6b6085750a",
+            "id": "25eec4f4847887cd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "THEORYSM/Concepts/Meson mixing.md",
+                "file": "THEORYSM/Particles/Hadrons/B-meson.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Meson mixing"
+              "title": "B-meson"
             }
           },
           {
-            "id": "db8c11c84dc9ff33",
+            "id": "1b13c1dd76c04f8b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "THEORYSM/Concepts/CP violation.md",
+                "file": "THEORYSM/Particles/Hadrons/B-factories.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CP violation"
-            }
-          },
-          {
-            "id": "933e8b4167302251",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "THEORYSM/Particles/Hadrons/Kaon.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Kaon"
+              "title": "B-factories"
             }
           }
         ],
@@ -96,7 +82,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#tobecompleted",
+                "query": " ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -137,7 +123,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "THEORYSM/Concepts/CP violation.md",
+                "file": "THEORYSM/Particles/Hadrons/B-factories.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -147,7 +133,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for CP violation"
+              "title": "Backlinks for B-factories"
             }
           },
           {
@@ -241,44 +227,46 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "db8c11c84dc9ff33",
+  "active": "1b13c1dd76c04f8b",
   "lastOpenFiles": [
-    "THEORYSM/Concepts/D meson.md",
-    "THEORYSM/Concepts/Meson mixing.md",
-    "THEORYSM/Particles/Hadrons/Kaon.md",
-    "assets/Pasted image 20260409152525.png",
-    "THEORYSM/Concepts/CP violation.md",
-    "assets/Pasted image 20260409152515.png",
-    "THEORYSM/Particles/Hadrons/Quarks.md",
+    "THEORYSM/Particles/Hadrons/B-meson.md",
+    "THEORYSM/Particles/Hadrons/B-factories.md",
+    "assets/Pasted image 20260415210639.png",
+    "assets/Pasted image 20260415204022.png",
+    "DETECTORS/SignalCollection/DetectorType/SiPM.md",
+    "DETECTORS/SignalCollection/Mechanism/Semiconductor detectors.md",
+    "DETECTORS/SignalCollection/Mechanism/Scintillators.md",
     "THEORYSM/Particles/Hadrons/Mesons.md",
-    "assets/Pasted image 20260409151139.png",
-    "assets/Pasted image 20260409151044.png",
-    "assets/Pasted image 20260409151037.png",
-    "assets/Pasted image 20260409150851.png",
-    "TODO/Gotchas in decays and rates.md",
-    "TODO/Honest questions!.md",
-    "TODO/Typical widths.md",
-    "TODO/Topics to study better.md",
-    "TODO/Fundamental constant measurement approaches.md",
-    "THEORYSM/Forces/Weak force.md",
-    "THEORYSM/Forces/Strong force.md",
-    "THEORYSM/Concepts/QGP phase diagram.md",
-    "THEORYSM/Concepts/Quark-parton.md",
-    "THEORYSM/Concepts/Strong coupling.md",
-    "THEORYSM/Concepts/EWSB.md",
-    "assets/Pasted image 20260409134515.png",
-    "assets/Pasted image 20260409134105.png",
-    "assets/Pasted image 20260409130345.png",
-    "assets/Pasted image 20260409115201.png",
-    "THEORYSM/Concepts/Breit-Wigner.md",
-    "THEORYSM/Concepts/Bjorken scaling.md",
-    "THEORYSM/Concepts/Callan-Gross.md",
-    "THEORYSM/Concepts/Confinement.md",
-    "THEORYSM/Concepts/DGLAP.md",
-    "THEORYSM/Concepts/EMC.md",
-    "THEORYSM/Concepts/Fully inclusive.md",
-    "THEORYSM/Concepts/Gell-Mann.md",
-    "THEORYSM/Concepts/GIM.md",
+    "DETECTORS/Interactions/Particle Type/Gamma.md",
+    "THEORYSM/Particles/Hadrons/D meson.md",
+    "THEORYSM/Concepts/CKM.md",
+    "*OTHER/TODO.md",
+    "*OTHER/Fundamental constant measurement approaches.md",
+    "THEORYSM/Concepts/QCD phase diagram.md",
+    "THEORYSM/Particles/Hadrons/Baryon number.md",
+    "assets/Pasted image 20260415184656.png",
+    "*OTHER/Typical widths.md",
+    "DETECTORS/Interactions/Concepts/Compton scattering.md",
+    "_RESEARCHTALK/Draft 2.md",
+    "*OTHER/Topic List.md",
+    "NEWPHYSICS/Open Problems.md",
+    "NEWPHYSICS/Precision physics.md",
+    "THEORYSM/Particles.md",
+    "THEORYSM/Fundamental constants.md",
+    "_RESEARCHTALK/Plan meeting 1..md",
+    "*OTHER/Gotchas in decays and rates.md",
+    "*OTHER/Honest questions!.md",
+    "THEORYSM/Particles/Hadrons/Baryons.md",
+    "THEORYSM/Particles/Hadrons/J PSI.md",
+    "J",
+    "assets/Pasted image 20260413224756.png",
+    "assets/Pasted image 20260413162139.png",
+    "assets/Pasted image 20260413161708.png",
+    "assets/Pasted image 20260413161058.png",
+    "assets/Pasted image 20260413155025.png",
+    "assets/Pasted image 20260413154553.png",
+    "assets/Pasted image 20260413135828.png",
+    "APPLICATIONS",
     "NEWPHYSICS/NEWTHEORIES",
     "DETECTORS/Experiments",
     "THEORYSM/Collision",
@@ -287,8 +275,6 @@
     "NUCLEAR/Concepts",
     "Untitled.canvas",
     "THEORYSM/Problems",
-    "_RESEARCHTALK",
-    "THEORYSM/Particles/Hadrons",
-    "THEORYSM/Particles/Bosons"
+    "_RESEARCHTALK"
   ]
 }

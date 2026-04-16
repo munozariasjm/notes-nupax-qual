@@ -93,18 +93,3 @@ After successfully demonstrating the concept, now world experts in ab-initio nuc
 The ultimate goal is to end up by connecting the nuclear force with true SM parameters by building shared emulators with LatticeQCD efforts...
 
 All of this to have a better understanding of the nuclear force.
-
-
-
-## Questions
-
-1. Capi, how do we not get Na into the interaction region?
-
-
-### Suggestions from the group
-
-1. Split the board in 3
-2. Deal with fidelity better
-3. Better explanation of what emulation does
-4. Mention the publications
-5. 

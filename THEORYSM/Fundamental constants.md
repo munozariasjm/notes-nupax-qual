@@ -10,8 +10,7 @@ Coupling constants (3):
 - $\alpha_W$ -> 1/30 @$M_Z$ (or Weinberg angle $\sin(\theta_W)\sim 0.235$).
 
 Mixing Matrices (4 params each):
-
-- [[PMNS]]
+- [[PMNS]] (or 6 if Majorana)
 - [[CKM]]
 
 [[Higgs]]:

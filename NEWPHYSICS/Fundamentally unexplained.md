@@ -1,5 +1,9 @@
 
-[[Neutrino mass problem]]
-[[Dark matter]]
-[[Strong CP problem]]
-[[Higgs naturalness]]
+Ranked in order of (IMO) importance
+
+- [[Higgs naturalness]]
+- [[Strong CP problem]]
+- [[Neutrino mass problem]]
+- [[DM]]
+
+

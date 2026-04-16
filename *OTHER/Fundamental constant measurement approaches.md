@@ -11,3 +11,6 @@ In order or precision(?)
 	- Tension seems well resolved from better pQCD calculations. (Exp from Fermilab).
 - Top mass
 	- Measuring the top mass can be done by either 
+- Weinberg angle
+	- Neutrino DIS -> Measuring the ratio of W vs Z mediated interactions. 
+	- ep asymmetry measurements -> Measure the rate of $\gamma$ vs weak mediated interactions using the fact that the weak interaction maximally violates parity.

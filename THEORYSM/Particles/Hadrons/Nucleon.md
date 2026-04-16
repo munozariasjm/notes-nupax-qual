@@ -1,0 +1,2 @@
+
+In principle, we could think of the [[Protons]] and [[Neutron]] as being the same particle with different isospin asignment. This symmetry is broken at high nuclear Z, but overall is a good description.

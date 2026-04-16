@@ -3,10 +3,8 @@ SM
 - Drell - Yan processes
 - Neutron mass
 - Proton radii puzzle
-- CEvNS
 - How do we know that the global phase (e.g. in PMNS) corresponds to CP violation?
 - Why dont neutrinos also scatter more from electrons at high energies?
--  WTF with the flavour SU(3) symmetry if this only covers the uds quarks.
 - How exactly do we know our CP violation is not enough (in the CKM + PMNs)
 - **QCD phase diagram**
 - EMC effect
@@ -17,10 +15,13 @@ SM
 - Kaon decay / mixing.
 - Sakarov's conditions
 - LSND anomaly
+- Other sources of CP
+- Measurements of the Z and W (well understood!)
 
 DETECTORS
 
 - What are the 10 most important experiments?
 - What are the neutrino detection mechanisms
 - Neutron detectors!
-
+- Bubble vs gas chamber
+- ION Sources- ECR?

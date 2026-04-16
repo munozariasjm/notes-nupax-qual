@@ -18,14 +18,15 @@ The matrix has 4 real parameters, which are 3 mixing angles, and a CP phase.
 
 ### The main strategy by element
 
+"beta-K-b // dd b // top"
+
 **First row**
-- $V_{ud}$ -> [[Superallowed beta decay]]
+- $V_{ud}$ -> [[Superallowed b decay]]
 - $V_{us}$ -> Kaon decays (leptonic and semileptonic)
 - $V_{ub}$ -> B meson decays (leptonic)
 
-
 **Second row**
-Since it's mostly stuff containing d's
+Since it's mostly stuff containing d's (remember D is meson containing $c$).
 
 - $V_{cd}$ D($c\bar d$) meson decay
 - $V_{cs}$ Strange D meson decay
@@ -35,6 +36,7 @@ Since it's mostly stuff containing d's
 
 Stuff with $t$ has to be measured directly using the inclusive top quark decay.
 But this is hard'ish because this is basically 1 in the tb component.
+Normally Kaon oscillations are a good place to do so.
 
 
 ### Unitarity triangle and CP

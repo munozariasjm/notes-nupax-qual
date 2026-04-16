@@ -17,6 +17,6 @@ This was the origin of the GIM mechanism. Basically we need the c like oscillati
 The process of meson mixing is also called B–Bbar oscillation.
 It has been observed at Fermilab and at LHCb.
 
-
-
 ### [[D meson]] Mixing 
+
+The D mesons often decay

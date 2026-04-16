@@ -17,7 +17,7 @@ There are two main approaches to probing QCD in colliders:
 
 ### Important related concepts
 
-The [[QGP phase diagram]]: 
+The [[QCD phase diagram]]: 
 Yields what happens when the energy of adding an extra baryon increases to the temperature.
 
 
