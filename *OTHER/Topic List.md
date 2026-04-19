@@ -12,7 +12,7 @@ Here is a brief list of topics important to cover:
 - CKM matrix (and elements)
 - alpha strong
 - QCD
-- QCD Diagram
+- QCD phase Diagram
 - Baryogenesis
 - LFU
 - Flavor anomalies

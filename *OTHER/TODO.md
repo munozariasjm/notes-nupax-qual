@@ -17,6 +17,8 @@ SM
 - LSND anomaly
 - Other sources of CP
 - Measurements of the Z and W (well understood!)
+- Supernovas
+- HHH
 
 DETECTORS
 
@@ -25,3 +27,11 @@ DETECTORS
 - Neutron detectors!
 - Bubble vs gas chamber
 - ION Sources- ECR?
+- Accelerators
+
+APPLICATIONS
+
+- PET
+- CT
+- radiation therapy
+-  smoke detectors, carbon dating

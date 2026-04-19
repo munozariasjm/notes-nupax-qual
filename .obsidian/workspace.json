@@ -4,53 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "72ca0060d6bbcde9",
+        "id": "5ef99c2ec4b86a6b",
         "type": "tabs",
         "children": [
           {
-            "id": "519e7516106ffddc",
+            "id": "9750c4f15bc39bf6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "THEORYSM/Particles/Hadrons/Mesons.md",
+                "file": "NEWPHYSICS/CMB.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mesons"
+              "title": "CMB"
             }
           },
           {
-            "id": "25eec4f4847887cd",
+            "id": "fa59b5c7ce950cdd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "THEORYSM/Particles/Hadrons/B-meson.md",
+                "file": "THEORYSM/Concepts/GZK cutoff.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "B-meson"
-            }
-          },
-          {
-            "id": "1b13c1dd76c04f8b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "THEORYSM/Particles/Hadrons/B-factories.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "B-factories"
+              "title": "GZK cutoff"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -227,54 +213,54 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "1b13c1dd76c04f8b",
+  "active": "fa59b5c7ce950cdd",
   "lastOpenFiles": [
-    "THEORYSM/Particles/Hadrons/B-meson.md",
-    "THEORYSM/Particles/Hadrons/B-factories.md",
-    "assets/Pasted image 20260415210639.png",
-    "assets/Pasted image 20260415204022.png",
-    "DETECTORS/SignalCollection/DetectorType/SiPM.md",
-    "DETECTORS/SignalCollection/Mechanism/Semiconductor detectors.md",
-    "DETECTORS/SignalCollection/Mechanism/Scintillators.md",
-    "THEORYSM/Particles/Hadrons/Mesons.md",
-    "DETECTORS/Interactions/Particle Type/Gamma.md",
-    "THEORYSM/Particles/Hadrons/D meson.md",
-    "THEORYSM/Concepts/CKM.md",
-    "*OTHER/TODO.md",
-    "*OTHER/Fundamental constant measurement approaches.md",
-    "THEORYSM/Concepts/QCD phase diagram.md",
-    "THEORYSM/Particles/Hadrons/Baryon number.md",
-    "assets/Pasted image 20260415184656.png",
-    "*OTHER/Typical widths.md",
+    "THEORYSM/Concepts/GZK cutoff.md",
+    "NEWPHYSICS/CMB.md",
+    "*OTHER/Know to draw.md",
+    "*OTHER/Questions4ppl.md",
+    "DETECTORS/Interactions/Concepts/Landau Distribution.md",
+    "DETECTORS/Interactions/Concepts/Larmor's formula.md",
+    "DETECTORS/Interactions/Concepts/Moliere Radius.md",
+    "DETECTORS/Interactions/Concepts/Multiple Coulomb Scattering.md",
+    "DETECTORS/Interactions/Concepts/Pair production.md",
+    "DETECTORS/Interactions/Concepts/Ionization and Excitation.md",
+    "DETECTORS/Interactions/Concepts/Hadronic Interactions.md",
+    "DETECTORS/Interactions/Concepts/Electromagnetic Shower.md",
+    "*OTHER/Energy Scales.md",
     "DETECTORS/Interactions/Concepts/Compton scattering.md",
-    "_RESEARCHTALK/Draft 2.md",
-    "*OTHER/Topic List.md",
-    "NEWPHYSICS/Open Problems.md",
-    "NEWPHYSICS/Precision physics.md",
+    "THEORYSM/Particles/Leptons/Electrons.md",
+    "THEORYSM/Concepts/Cosmogenesis.md",
+    "NEWPHYSICS/DM.md",
+    "assets/Pasted image 20260418171707.png",
+    "THEORYSM/Concepts/CPT.md",
+    "THEORYSM/The Standard Model.md",
     "THEORYSM/Particles.md",
     "THEORYSM/Fundamental constants.md",
-    "_RESEARCHTALK/Plan meeting 1..md",
-    "*OTHER/Gotchas in decays and rates.md",
-    "*OTHER/Honest questions!.md",
-    "THEORYSM/Particles/Hadrons/Baryons.md",
-    "THEORYSM/Particles/Hadrons/J PSI.md",
+    "DETECTORS/Interactions/Particle Type/Neutron detectors.md",
+    "NEWPHYSICS/Precision physics.md",
+    "APPLICATIONS/Nuclear reactors.md",
+    "APPLICATIONS/Nuclear Fusion.md",
+    "THEORYSM/Particles/Hadrons/Neutron.md",
+    "assets/Pasted image 20260418165924.png",
+    "assets/Pasted image 20260418163244.png",
+    "assets/Pasted image 20260418162834.png",
+    "assets/Pasted image 20260418150403.png",
+    "assets/Pasted image 20260418142709.png",
+    "assets/Pasted image 20260418130137.png",
+    "assets/Pasted image 20260417104058.png",
+    "assets/Pasted image 20260417095113.png",
+    "assets/Pasted image 20260417093839.png",
+    "Untitled",
+    "DETECTORS/Experiments/By name",
+    "DETECTORS/Experiments/Concepts",
     "J",
-    "assets/Pasted image 20260413224756.png",
-    "assets/Pasted image 20260413162139.png",
-    "assets/Pasted image 20260413161708.png",
-    "assets/Pasted image 20260413161058.png",
-    "assets/Pasted image 20260413155025.png",
-    "assets/Pasted image 20260413154553.png",
-    "assets/Pasted image 20260413135828.png",
     "APPLICATIONS",
     "NEWPHYSICS/NEWTHEORIES",
     "DETECTORS/Experiments",
     "THEORYSM/Collision",
     "NUCLEAR/Moments",
     "NUCLEAR/Nuclear Models",
-    "NUCLEAR/Concepts",
-    "Untitled.canvas",
-    "THEORYSM/Problems",
-    "_RESEARCHTALK"
+    "Untitled.canvas"
   ]
 }

@@ -41,6 +41,20 @@
         "a": 1,
         "rgb": 3110237
       }
+    },
+    {
+      "query": "path: _RESEARCHTALK  ",
+      "color": {
+        "a": 1,
+        "rgb": 14048448
+      }
+    },
+    {
+      "query": "path:NEWPHYSICS  ",
+      "color": {
+        "a": 1,
+        "rgb": 15318821
+      }
     }
   ],
   "collapse-display": false,
@@ -53,6 +67,6 @@
   "repelStrength": 7.63159977835827,
   "linkStrength": 0.601559407899945,
   "linkDistance": 66,
-  "scale": 0.4632495689250253,
+  "scale": 1.214468057038167,
   "close": true
 }

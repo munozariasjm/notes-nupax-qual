@@ -119,9 +119,9 @@ All of this to close the experiment theory gap in nuclear physics.
 ### About the experiment
 
 1. **Can you describe better your experiment?**
-	Basically, our experiment is 
+	Basically, our experiment uses the electronic states to probe the EM moments of the nuclei. There are many approaches to do so... one of the ones I have been working in the past is 
 
-2. **What are the energy scales you measure**
+3. **What are the energy scales you measure**
 	The energy scale of a normal isotopic shift is determined by the formula to obtain the charge radii:
 	$$
 \delta\nu^{AA'} = K_{ms}(1/m_A - 1/m_{A'}) + F(\delta\bra\ r^2\ket)

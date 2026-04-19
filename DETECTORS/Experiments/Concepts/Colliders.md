@@ -1,4 +1,8 @@
-Some historical colliders and some of their contribution:
+Some historical colliders and some of their contribution.
+You can always collide many things.
+In the particle-particle collider we have:
+[[e+e- colliders]]
+[[pp colliders]]
 
 
 **Historical**

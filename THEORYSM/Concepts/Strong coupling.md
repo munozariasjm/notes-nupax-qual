@@ -9,7 +9,7 @@ The _beta_ coefficients here are computable from QCD by doing loop diagrams, and
 
 Note that one can (at first order) take the $\alpha$ and renormalize the integral with $$\alpha \approx b_0 \ln(\mu^2/\Lambda^2)$$This integral diverges when the momentum transfer is bigger than $\Lambda$. This lambda's value can be set in values around **200–300 MeV**.
 
-Hence, at low energies (i.e. nuclear force), the alpha is too big to be perturbaitve, while around the mass of the W the value is around 0.12.
+Hence, at low energies (i.e. nuclear force), the alpha is too big to be perturbative, while around the mass of the W the value is around 0.12.
 
 # Measuring the strong coupling
 

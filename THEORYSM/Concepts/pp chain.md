@@ -12,7 +12,7 @@ So the reaction as a whole is $4p \rightarrow \ ^4He + 2\gamma + \bar \nu e$. Wh
 
 The neutrino's from this first energy are characteristic because they have energies smaller than 1MeV so they are extremely hard to detect experimentally (mainly because of the first)
 
-The two other pp chain mechanisms lead to the generation of B and Be which generate bigger energy solar [[Neutrino]].
+The two other pp chain mechanisms lead to the generation of B and Be which generate bigger energy solar [[Neutrinos]].
 
 
 

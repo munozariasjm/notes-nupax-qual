@@ -59,3 +59,7 @@ For the initial discovery, the two analysis that created the cleanest signal are
 * We know the Higgs is spin-0 because of the way it decays to other particles (conserving momentum) and parity for example in the case of H->$\gamma\gamma$. It does not seem to violate CP (in the SM).
 * One of the main reason why [[e+e- colliders]] are so promising is because we know more precisely the initial energy without the QCD noise. This allows us to use the The Recoil Mass Method by tagging the decay modes of the Z in (ee->ZH Higgs-strahlung) independent of the H decay modes.
 
+
+## What is next?
+
+- No body has seen the higgs self coupling.

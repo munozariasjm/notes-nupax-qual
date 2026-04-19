@@ -1,16 +1,17 @@
 The theory of fundamental understanding... 
 Or put another way, a fitting of 26 [[Fundamental constants]] to the universe.
 
-Follows a symmetry group of the form:
+Follows a symmetry (before SSB) group of the form:
+$$
+U(1)_Y\ \otimes \ \ SU(2)_W \ \otimes \ SU(3)
 
 $$
-U(1)_Y\ \ \otimes \ \ SU(2)_W \ \ SU(3)
+Or after the SSB
+$$
+U(1)_{EM}\ \otimes  \ \ SU(3)_C
 
 $$
-
-To describe the SM we need to account for the:
-
-- [[Particles]] and their interactions.
+To describe the SM we need to account for [[Particles]] and their interactions which arise from fields interacting in a Lagrangian.
 
 ### [[Forces]]:
 

@@ -1,5 +1,3 @@
-#tobecompleted 
-
 Three flavors of neutrinos (in the weak basis):
 
 [[Electron Neutrinos]]
@@ -8,6 +6,8 @@ Three flavors of neutrinos (in the weak basis):
 
 We are always exposed to a shit ton of neutrinos from the sun (~1Million $\nu/cm^2$) but the cross section is incredibly small (~$10^{-38}cm^2$).
 ![[Pasted image 20260413092142.png|525]]
+
+That one weird peak is called Glashow resonance, and it corresponds to a **Glashow resonance**, which is the exact energy required to produce a $W$ boson. Note this doesn't happen for the Z because the only type of neutrino NC is a t-process, which dont produce resonances.
 ### Neutrino mass
 Neutrinos are massless in the SM because the coupling to the Yukawa term is zero (so the Higgs doesn't give them any mass), we could potentially just assign some mass to them, but that doesn't explain the couplings are orders of magnitude smaller than what we expect. Technically, we could give them mass via the Dirac mass term but that breaks gauge symmetry, so the only option to give them mass relies in BSM physics. 
 This is one of the biggest problems in hep, of unexplained [[Neutrino mass]].
@@ -74,7 +74,6 @@ $$
 - Solar neutrinos -> ~1-8 MeV
 - Atmosferic -> >1GeV
 - Beams -> ~GeV
-
 # How do we make a neutrino beam
 
 The idea is to use decays of $\pi$ and Kaons. So we can take a proton beam and smash that into a thin target (for example DUNE uses graphite).
@@ -89,4 +88,15 @@ For a charged current interaction, you’re looking for no incoming particle + s
 
 # Detection mechanisms
 See [[Neutrino detectors]].
+
+
+
+
+### Discovery
+
+The endpoint of the spectrum in beta decay would basically indicate that the electron should in principle gather all of the energy remaining. But we observe a spectrum like the following:
+
+![[Pasted image 20260415223134.png]]
+
+People thought it was because the energy wasn't being conserved, but it was... we were just missing the neutrinos.
 
