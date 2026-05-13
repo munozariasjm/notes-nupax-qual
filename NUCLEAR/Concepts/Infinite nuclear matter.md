@@ -1,0 +1,3 @@
+Type of nuclear system with infinite number of protons and neutrons...
+
+This is helpful when talking about QCD (hadron gas) and nuclei.

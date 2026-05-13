@@ -14,6 +14,7 @@ Charm and bottom quarks help because:
 - heavy-quark systems have **narrower** states (smaller widths) more often,
 - thresholds are cleaner and spectroscopy is richer,
 - some multiquark configurations may be more tightly bound when they include heavy quarks (e.g. doubly-heavy tetraquarks are a major target).
+A good example is P(4380)+, discovered at [[LHCb]].
 
 **Glueballs**
 

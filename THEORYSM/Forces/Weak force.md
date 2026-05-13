@@ -1,6 +1,6 @@
 
 The weak force is somewhat the special 'guy' of the SM. 
-This is because it maximally violates P and also violates C symmetry, which leads into overall CP violation. 
+This is because it maximally violates P (see [[Wu's experiment]]) and also violates C symmetry, which leads into overall CP violation. 
 
 The Weak lagrangian of the SM is:
 $$
@@ -17,7 +17,7 @@ $$\mathcal{M}^2 \sim (g_V^2 + g_A^2)$$
 where $g_V = T_3 - 2Q\sin\theta_W$ and $g_A = T_3$. 
 It is important to note that there are no treeloop FCNC (Flavor Changing Neutral Currents) in the SM. This is the famous [[GIM]].
 
-**[[W]] bosons**:
+**[[W boson]] bosons**:
 Couples only to left handed particles in the polarization state of the W (3 options). Moreover, the W decays around 67% hadronically as $\Gamma(had)\approx 6(\Gamma(lep))$.
 It can also couple to $ZWW$ and $\gamma WW$.
 

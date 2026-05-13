@@ -10,6 +10,6 @@ Note that this happens to ALL charged particles.... but it is more important in 
 - Minimum energy loss defines: [[MIP]]
 - Fluctuations described by a Landau Distribution.
 - Distinct from interaction with nuclei: [[Multiple Coulomb Scattering]]
-- At high energy, competes with: [[Bremsstrahlung]] (for electrons)
+- At high energy, competes with: [[Bremsstrahlung]] (mainly for electrons)
 - Exploited for particle ID via: [[dE-dx Particle Identification]]
 - Signal used by: [[Gaseous detectors]] and [[Semiconductor detectors]].

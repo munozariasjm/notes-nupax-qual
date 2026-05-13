@@ -13,9 +13,9 @@ For instance:
 
 A good approximation:
 $$
-x_0 \approx \frac{180A}{Z^2}
+x_0 \approx \frac{180A}{Z^2} [gm/cm^2]
 $$
-
+DONT FORGET TO DEVIDE BY THE MATERIAL DENSITY.
 
 ## Key Radiation Length Values ($X_0$)
 

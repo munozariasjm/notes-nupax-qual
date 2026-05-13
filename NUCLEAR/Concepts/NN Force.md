@@ -17,7 +17,9 @@ In addition to this, protons feel the repulsion force from Coulomb, which create
 
 # Deuterium
 
-A natural test bed for this nuclear force is the simplest nuclei that only contains 1n and 1p (i.e. $^2H$). Deuterio is a very interesting case of an admixture because the Tensor potential mixes the S (L=0) and the D (L=2) waves.
+A natural test bed for this nuclear force is the simplest nuclei that only contains 1n and 1p ($^2H$). It is the only bound system of two nucleons.
+
+It is a very interesting case of an admixture because the Tensor potential mixes the S (L=0) and the D (L=2) waves.
 
 Without this tensor force, the deuterium would be in a purely $^3S_1$ state. There are two easy experimental demonstration of this:
 

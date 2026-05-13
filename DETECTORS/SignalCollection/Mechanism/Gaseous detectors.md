@@ -21,18 +21,35 @@ The disadvantage:
 
 Ion-electron pairs drifted by E-field, Townsend avalanche near the anode.
 The reason why the X-Axis is limited to only 1KV is because for higher voltages the gas falls apart.
+
+However, nicer mixtures (like the magic gas: Ar + Isobutane + freon) can resist voltages all the way up to ~40kV.
 ### Modern gaseous detectors
 
 After the electronic detection revolution we started seeing nice applications.
 Modern detectors work in the proportional region mainly. And some good examples are:
 
-
 For tracking:
+	[[Bubble Chamber]]
+	[[Multiwire Gas Detector]]
 	[[Drift chamber]] 
 	[[MPGDs]]
 For actual PID:
 	[[Gas TPCs]]
 	[[RPCs]]
+
+
+Detectors by resolution!
+
+
+| Detector       | Resolution   |
+| -------------- | ------------ |
+| Bubble chamber | -            |
+| MWGP           | ~ 1 mm       |
+| Drift chambers | ~ 100 $\mu$m |
+| MicroMEGAS     | ~ 30 $\mu$m  |
+| TCP            |              |
+
+
 ### Historical
 
 These detector's revolution happened with 'image' based detectors like bubble and spark chambers.

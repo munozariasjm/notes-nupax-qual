@@ -41,7 +41,7 @@ For accelerators the T decreases quadratically with $\mu_B$.
 # Things we don't know yet.
 
 - Is there a cross-over really?
-- Given that we know of the existance of a phase transition... (we dont know the order of the transition yet), and that we think the sector on the left is an analyitic cross over (smooth)... What is happening? Could this be related to the [[CMB]]?
+- Given that we know of the existance of a phase transition... (we dont know the order of the transition yet), and that we think the sector on the left is an analyitic cross-over (smooth)... What is happening? Could this be related to the [[CMB]]?
 - Is there a critical point?
 
 

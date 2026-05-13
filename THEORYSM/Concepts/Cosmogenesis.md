@@ -56,3 +56,10 @@ The protons and neutrons start to form bound states of $H$ and $He$ (although al
 (300k years)
 
 Atoms form (electrons can attach to the nuclei). This implies that now the $\gamma$s can move freely. This is when the radiation from the [[CMB]] was created.
+
+---
+
+# Gotchas
+
+
+- Note this whole process only generated nuclei up to Li(Z=3). For all of the other elements we rely on [[Stellar nucleosynthesis]]

@@ -21,4 +21,5 @@ Where $\theta_{12}$ is known as the solar _mixing_ angle.
 Measuring the elements of the matrix is very involved for difficulties in detection of different flavors.
 
 1. $\theta_{12}$: [[Solar neutrinos]]
-2. 
+2. $\theta_{23}$: [[Cosmic rays]]
+3. $\theta_{13}$: Long baseline experiments / reactor

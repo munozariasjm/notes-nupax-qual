@@ -7,3 +7,4 @@ $$
 
 Here $E_c$ is the [[Critical energy]] because the interaction is quenched by when the electron can do bremsstrahlung.
 Also, $E_s$ is a scale energy ($\approx 21.2$ MeV).
+

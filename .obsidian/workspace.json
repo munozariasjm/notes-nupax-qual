@@ -4,39 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "5ef99c2ec4b86a6b",
+        "id": "1b9d1bed93f4c77c",
         "type": "tabs",
         "children": [
           {
-            "id": "9750c4f15bc39bf6",
+            "id": "940cfa708cc2a327",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "NEWPHYSICS/CMB.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "CMB"
-            }
-          },
-          {
-            "id": "fa59b5c7ce950cdd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "THEORYSM/Concepts/GZK cutoff.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "GZK cutoff"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -213,45 +194,46 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "fa59b5c7ce950cdd",
+  "active": "940cfa708cc2a327",
   "lastOpenFiles": [
-    "THEORYSM/Concepts/GZK cutoff.md",
-    "NEWPHYSICS/CMB.md",
-    "*OTHER/Know to draw.md",
-    "*OTHER/Questions4ppl.md",
-    "DETECTORS/Interactions/Concepts/Landau Distribution.md",
-    "DETECTORS/Interactions/Concepts/Larmor's formula.md",
-    "DETECTORS/Interactions/Concepts/Moliere Radius.md",
-    "DETECTORS/Interactions/Concepts/Multiple Coulomb Scattering.md",
-    "DETECTORS/Interactions/Concepts/Pair production.md",
-    "DETECTORS/Interactions/Concepts/Ionization and Excitation.md",
-    "DETECTORS/Interactions/Concepts/Hadronic Interactions.md",
-    "DETECTORS/Interactions/Concepts/Electromagnetic Shower.md",
-    "*OTHER/Energy Scales.md",
-    "DETECTORS/Interactions/Concepts/Compton scattering.md",
-    "THEORYSM/Particles/Leptons/Electrons.md",
-    "THEORYSM/Concepts/Cosmogenesis.md",
-    "NEWPHYSICS/DM.md",
-    "assets/Pasted image 20260418171707.png",
-    "THEORYSM/Concepts/CPT.md",
-    "THEORYSM/The Standard Model.md",
-    "THEORYSM/Particles.md",
-    "THEORYSM/Fundamental constants.md",
+    "DETECTORS/Interactions/Concepts/Radiation length.md",
+    "DETECTORS/Interactions/Concepts/Delta Rays.md",
+    "DETECTORS/Interactions/Particle Type/Light charged.md",
+    "THEORYSM/Concepts/Confinement.md",
+    "THEORYSM/Concepts/CNO cycle.md",
+    "NUCLEAR/Moments/Static EM moments.md",
+    "NUCLEAR/Concepts/Giant resonances.md",
+    "DETECTORS/SignalCollection/DetectorType/PMTs.md",
+    "DETECTORS/SignalCollection/Mechanism/Cherenkov detectors.md",
+    "DETECTORS/SignalCollection/Mechanism/Bubble Chamber.md",
+    "DETECTORS/SignalCollection/Concepts/Quenching gases.md",
     "DETECTORS/Interactions/Particle Type/Neutron detectors.md",
-    "NEWPHYSICS/Precision physics.md",
-    "APPLICATIONS/Nuclear reactors.md",
-    "APPLICATIONS/Nuclear Fusion.md",
-    "THEORYSM/Particles/Hadrons/Neutron.md",
-    "assets/Pasted image 20260418165924.png",
-    "assets/Pasted image 20260418163244.png",
-    "assets/Pasted image 20260418162834.png",
-    "assets/Pasted image 20260418150403.png",
-    "assets/Pasted image 20260418142709.png",
-    "assets/Pasted image 20260418130137.png",
-    "assets/Pasted image 20260417104058.png",
-    "assets/Pasted image 20260417095113.png",
-    "assets/Pasted image 20260417093839.png",
-    "Untitled",
+    "DETECTORS/Interactions/Particle Type/Neutrino detectors.md",
+    "DETECTORS/Interactions/Particle Type/Applications.md",
+    "DETECTORS/Interactions/Particle Type/Gamma.md",
+    "DETECTORS/Interactions/Concepts/Compton scattering.md",
+    "DETECTORS/Interactions/Concepts/Ionization and Excitation.md",
+    "DETECTORS/Interactions/Concepts/MIP.md",
+    "DETECTORS/SignalCollection/DetectorType/dE-dx Particle Identification.md",
+    "DETECTORS/SignalCollection/Mechanism/Semiconductor detectors.md",
+    "DETECTORS/SignalCollection/DetectorType/PIN photodiode.md",
+    "DETECTORS/SignalCollection/DetectorType/Avalanche Photodiode.md",
+    "DETECTORS/SignalCollection/DetectorType/SiPM.md",
+    "DETECTORS/SignalCollection/DetectorType/Silicon strip detector.md",
+    "DETECTORS/SignalCollection/DetectorType/Silicon pixel detector.md",
+    "DETECTORS/SignalCollection/Mechanism/Gaseous detectors.md",
+    "assets/Pasted image 20260427001048.png",
+    "assets/Pasted image 20260427000326.png",
+    "assets/Pasted image 20260426225623.png",
+    "assets/Pasted image 20260426173339.png",
+    "assets/Pasted image 20260426103141.png",
+    "_SPECIAL_TTALK",
+    "assets/Pasted image 20260422112325.png",
+    "assets/Pasted image 20260421114525.png",
+    "assets/Pasted image 20260421110802.png",
+    "assets/Pasted image 20260421103520.png",
+    "assets/Pasted image 20260421094818.png",
+    "Untitled.canvas",
     "DETECTORS/Experiments/By name",
     "DETECTORS/Experiments/Concepts",
     "J",
@@ -260,7 +242,6 @@
     "DETECTORS/Experiments",
     "THEORYSM/Collision",
     "NUCLEAR/Moments",
-    "NUCLEAR/Nuclear Models",
-    "Untitled.canvas"
+    "NUCLEAR/Nuclear Models"
   ]
 }

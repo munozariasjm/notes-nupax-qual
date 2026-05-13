@@ -1,5 +1,0 @@
-
-[[Draft 1]]
-[[Draft 2]]
-[[Draft 3]]
-

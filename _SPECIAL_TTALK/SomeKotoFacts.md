@@ -1,0 +1,4 @@
+- The length of the first collimator is around 4 meters and the second 4.5 (Iron and Tungsten).
+- The metal is a 2T electromagnetic swiping magnets magnet
+- Proton spill of 10^14 PoTs and from there they have 10^7 Kls at the exit of the beamline. This is calibrated with $Kl\to 3\pi$.
+- They expect to have mean kaon energy of 1.4GeV, while their neutrons around 2GeV.

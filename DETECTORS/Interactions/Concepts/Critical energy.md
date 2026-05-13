@@ -5,6 +5,8 @@ $$\bigg(\frac{dE}{dx}\bigg)_{ionization} = \bigg(\frac{dE}{dx}\bigg)_{bremstrahl
 Commonly, we can use as a proxy for solid targets:
 $$E_c = \frac{610MeV}{Z+1.24}$$
 
+On the other hand for gases: 
+$$E_c = \frac{710MeV}{Z+0.92}$$
 ## Key Critical Energy Values ($E_c$)
 
 | Material | $E_c$ | Comments |

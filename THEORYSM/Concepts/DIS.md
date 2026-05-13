@@ -14,7 +14,9 @@ $$$$
 \frac{d^2\sigma}{dQ^2\, dx} = \frac{4\pi\alpha^2}{Q^4}\left[\frac{(1-y)}{x}\, F_2(x,Q^2) + y^2\left(F_1(x,Q^2)\right)\right]$$
 The first studies were done at SLAC (5-20 GeV where) they get:
 
-![[Pasted image 20260402082850.png|305]]
+
+![[Pasted image 20260420154926.png]]
+![[Pasted image 20260402082850.png|442]]
 ![[Pasted image 20260402083037.png|248]]
 **Physical meaning of each piece**
 
@@ -78,4 +80,4 @@ To explain all of these, we need to introduce the [[Quark-parton]].
 
 7. **$R$ ratio normalizes to $\mu^+\mu^-$, not Bhabha.** Bhabha has a $t$-channel that contaminates the $s$-channel annihilation physics. Bhabha is used for **luminosity measurement**, not for $R$. See [[R ratio]].
 
-8. **$x_B > 1$ is possible in nuclei.** If the struck nucleon has Fermi momentum (it's moving inside the nucleus), the effective target mass in $x_B = Q^2/2M\nu$ is no longer a single free nucleon, you can probe [[short-range correlations]] where two nucleons share the photon's momentum. This is Q306/Q483 and connects to the [[EMC]].
+8. **$x_B > 1$ is possible in nuclei.** If the struck nucleon has Fermi momentum (it's moving inside the nucleus), the effective target mass in $x_B = Q^2/2M\nu$ is no longer a single free nucleon, you can probe [[Short-range correlations]] where two nucleons share the photon's momentum. This is Q306/Q483 and connects to the [[EMC]].

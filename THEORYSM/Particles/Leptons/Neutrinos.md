@@ -21,7 +21,9 @@ $$
 $$
 IH: m_3\ll m_1 \leq  m_2
 $$
-
+The difference is very big for double beta decay scenarios.
+![[Pasted image 20260419134546.png|441]]
+This is the so called tong plot... so we see that the the majorana mass of neutrinos excludes regions in cases we are interested of NO (preferred) at around 3$\sigma$.
 The difference in propagation speeds is what give us the [[Neutrino oscillation]].
 
 Basically, we have constraints from the CMB and other cosmological sources that show us that the total mass of neutrinos is less than $1eV$.
@@ -90,8 +92,6 @@ For a charged current interaction, you’re looking for no incoming particle + s
 See [[Neutrino detectors]].
 
 
-
-
 ### Discovery
 
 The endpoint of the spectrum in beta decay would basically indicate that the electron should in principle gather all of the energy remaining. But we observe a spectrum like the following:
@@ -100,3 +100,15 @@ The endpoint of the spectrum in beta decay would basically indicate that the ele
 
 People thought it was because the energy wasn't being conserved, but it was... we were just missing the neutrinos.
 
+---
+
+# Open questions
+
+1. Is there a sterile neutrino? 
+	1. Microboone says no based on the dissapearance of $\nu_\mu$
+2. What is the ordering of the masses
+	1. We will see based on [[Superkamiokande]] and [[DUNE]]
+3. CP on neutrinos?
+	1. DUNE should be able to tell based on $P(\nu_\mu\to\nu_\mu) / P(\bar\nu_\mu\to\bar\nu_\mu)$.
+4. What is the absolute mass scale: 
+	1. [[KATRIN]], [[Project 8]] (RF cyclotron emission)

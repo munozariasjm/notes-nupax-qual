@@ -1,3 +1,3 @@
 - This massive underground tank in Japan is densely packed with photomultiplier tubes. Its practical energy threshold for detecting solar neutrinos (which produce electrons) is around **3.5 to 4.5 MeV**. Below this, the signal is entirely drowned out by background radiation, particularly from Radon-222 in the water.
 
-Its very interesting that they can nicely detect the flavor when interactions are of CC type because the electrons dont get stopped (via ionization), while muons stop.
+Its very interesting that they can nicely detect the flavor when interactions are of CC type because the electrons don't get stopped (via ionization), while muons stop.
