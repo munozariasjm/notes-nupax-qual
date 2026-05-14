@@ -68,6 +68,3 @@ The main background this process has is non-resonant ionization, which increases
 | **Beam Energy Drift**           | 0.0036(3) eV/hour                                        | The systematic drift in absolute beam energy observed over a 90-hour continuous measurement period.   |
 | **Scan Voltage Divider**        | 50 parts per million (ppm)                               | The quoted accuracy of the precision voltage divider used to measure the scanning voltage at the CEC. |
 | **Beam Misalignment (Spatial)** | Ion beam: $\le 6$ mm<br><br>  <br><br>Laser: $\le 10$ mm | The maximal positional deviations allowed through the 5 mm apertures spaced 2.1 m apart.              |
-
----
-### Improvements for new physics

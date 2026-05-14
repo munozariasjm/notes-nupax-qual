@@ -17,4 +17,3 @@ Some plots I will be needing to learn how to properly plot (with axis, and numer
 - PP chain
 - neutrino emission from the sun
 - EMC effect
-- 

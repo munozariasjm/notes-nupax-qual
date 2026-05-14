@@ -10,8 +10,12 @@ We can classify the detector types in several designs, but most of them in gener
 Silicon trackers are primarily used for **high-precision position sensing**
 
 - [[Silicon strip detector]]
-- [[Silicon pixel detector]]
-- Charge coupled devices
+- [[Silicon pixel detector]] — hybrid pixels (sensor bump-bonded to readout chip).
+- [[CCD]] — charge-coupled devices, low noise, slow (SLD, SENSEI).
+- [[MAPS]] — monolithic active pixels (ALICE ITS2, STAR HFT).
+- [[HVCMOS]] — high-voltage monolithic CMOS (Mu3e, ATLAS ITk).
+- [[DEPFET]] — in-pixel FET with internal gate (Belle II PXD).
+- [[3D silicon sensors]] — columnar electrodes for HL-LHC innermost layers.
 
 ### Silicon Photon detectors
 
@@ -20,6 +24,26 @@ These devices convert light (photons) into electrical signals, often for reading
 - [[SiPM]] (Silicon Photomultiplier)
 - [[Avalanche Photodiode]]
 - [[PIN photodiode]]
+
+### Timing silicon — 4D tracking
+
+- [[LGAD]] — Low Gain Avalanche Detectors, $\sim 30$ ps timing (ATLAS HGTD, CMS MTD).
+- AC-LGAD / TI-LGAD variants for pixelated 4D tracking.
+
+### Non-silicon solid-state
+
+- [[Germanium detector]] — best $\gamma$ energy resolution; cryogenic; $0\nu\beta\beta$ in $^{76}$Ge.
+- [[Diamond detector]] — wide bandgap, room-$T$, ultra-radiation-hard (LHC BCMs).
+- [[CdZnTe]] — high-$Z$, room-$T$ $\gamma$ imaging (NuSTAR, Swift-BAT, SPECT).
+
+### Cryogenic solid-state / superconducting
+
+Read out almost universally by a [[SQUID]] front-end.
+
+- [[Bolometers]] — energy-via-temperature absorbers (CUORE, CRESST).
+- [[TES]] — Transition Edge Sensors, best calorimetric resolution (CMB, X-IFU, SuperCDMS).
+- [[MKID]] — Microwave KIDs, frequency-multiplexed photon detectors.
+- [[SNSPD]] — Superconducting Nanowire Single Photon Detectors, $> 95\%$ PDE at telecom.
 
 The configuration is normally a **pn junction** with reverse bias so that there is a big depletion region. This is the case so that when a particle passes it creates the effect of having a very thin effect if a cathode and an anode.
 ![[Pasted image 20260324172000.png]]

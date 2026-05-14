@@ -7,5 +7,4 @@
 ## Section B
 
 - What is the hardest part
-- What is the biggest systematic?
-- 
+- What is the biggest systematic
