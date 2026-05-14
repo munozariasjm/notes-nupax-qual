@@ -1,0 +1,1 @@
+Heavy particles (all the way up to things like alpha particles) mainly loose energy via [[Ionization and excitation]], so their energy lost is computable via the [[Bethe-Bloch equation]].

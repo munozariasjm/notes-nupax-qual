@@ -1,0 +1,2 @@
+- The current pre shower calorimeter works with silicon strips with 2mm length to be able to distinguish $\pi^0\to 2\gamma$ from the $H\to2\gamma$. Keeping it at the right temperature was a challenge because of the ECAL's working temperature being very fixed, but the silicon inside the detector having to be between a certain energy range.
+- 

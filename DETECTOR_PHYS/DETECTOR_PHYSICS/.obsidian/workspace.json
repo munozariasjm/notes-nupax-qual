@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "3748dbaf9e485348",
+    "type": "split",
+    "children": [
+      {
+        "id": "fb0702c516cb7f90",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a91679d60ba43802",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f0a6d3c93a92648e",
+    "type": "split",
+    "children": [
+      {
+        "id": "3b9acd8e2920b912",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8fd004b5f95d5842",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "04a967ef9c79fb6a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "cc4dc8bfaa458273",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 345.5
+  },
+  "right": {
+    "id": "a750dc84190cc7c0",
+    "type": "split",
+    "children": [
+      {
+        "id": "ffd8502c55300aa4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dda67a92c15b71c2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "DRAFT 2.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for DRAFT 2"
+            }
+          },
+          {
+            "id": "5b991c23203a8b9b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "DRAFT 2.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from DRAFT 2"
+            }
+          },
+          {
+            "id": "1f1e5c594b14bb91",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e524adf3fff20a56",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b8410427d56a4f38",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "DRAFT 2.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of DRAFT 2"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "a91679d60ba43802",
+  "lastOpenFiles": [
+    "Untitled 2.md",
+    "Untitled 1.md",
+    "_assets/Pasted image 20260503085452.png",
+    "DRAFT 2.md",
+    "DETECTORS/DETECTORS.md",
+    "_TOPIC/DRAFT 1.md",
+    "DETECTORS/PARTICLES_AND_MATTER/Untitled.md",
+    "Plan.md",
+    "PID.md",
+    "EM showers.md",
+    "DETECTORS/PARTICLES_AND_MATTER/Compton scattering.md",
+    "_assets/Screenshot 2026-05-05 at 7.58.35 AM.png",
+    "DETECTORS/PARTICLES_AND_MATTER/Neutrons.md",
+    "_assets/Pasted image 20260503161607.png",
+    "_assets/Pasted image 20260503161604.png",
+    "DETECTORS/PARTICLES_AND_MATTER/Photons.md",
+    "DETECTORS/PARTICLES_AND_MATTER/Ionization and excitation.md",
+    "DETECTORS/PARTICLES_AND_MATTER/Multiple scattering.md",
+    "DETECTORS/PARTICLES_AND_MATTER/Electrons.md",
+    "DETECTORS/PARTICLES_AND_MATTER/Radiation length.md",
+    "DETECTORS/PARTICLES_AND_MATTER/Critical energy.md",
+    "DETECTORS/PARTICLES_AND_MATTER/Bremsstrahlung.md",
+    "_assets/Pasted image 20260503130110.png",
+    "_assets/Pasted image 20260503125739.png",
+    "DETECTORS/PARTICLES_AND_MATTER/Pair production.md",
+    "DETECTORS/PARTICLES_AND_MATTER/Bethe-Bloch equation.md",
+    "_assets/Pasted image 20260503123841.png",
+    "_assets/Pasted image 20260503123729.png",
+    "DETECTORS/PARTICLES_AND_MATTER/Photoelectric effect.md",
+    "_assets/Pasted image 20260503123412.png",
+    "_assets/Pasted image 20260503122957.png",
+    "DETECTORS/GENERAL_CHARACTERISTICS/Momentum resolution.md",
+    "DETECTORS/PARTICLES_AND_MATTER/Cherenkov radiation.md",
+    "DETECTORS/PARTICLES_AND_MATTER/MIP.md",
+    "Untitled.md",
+    "_TOPIC/Questions.md",
+    "_assets",
+    "Untitled",
+    "Untitled.base",
+    "_TOPIC",
+    "DETECTORS",
+    "DETECTORS/GENERAL_CHARACTERISTICS",
+    "DETECTORS/PARTICLES_AND_MATTER"
+  ]
+}

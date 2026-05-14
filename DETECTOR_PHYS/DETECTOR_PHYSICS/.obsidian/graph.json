@@ -1,0 +1,44 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:DETECTORS/PARTICLES_AND_MATTER  ",
+      "color": {
+        "a": 1,
+        "rgb": 14048348
+      }
+    },
+    {
+      "query": "path:DETECTORS/GENERAL_CHARACTERISTICS  ",
+      "color": {
+        "a": 1,
+        "rgb": 14069084
+      }
+    },
+    {
+      "query": "path:_TOPIC  ",
+      "color": {
+        "a": 1,
+        "rgb": 3094254
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.267447916666667,
+  "repelStrength": 8.14756944444444,
+  "linkStrength": 1,
+  "linkDistance": 156,
+  "scale": 1.0380579871062634,
+  "close": true
+}

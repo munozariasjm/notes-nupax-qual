@@ -1,0 +1,1 @@
+The death time of a detector is how much time can it pass between a measurement and the next recording of an event.
